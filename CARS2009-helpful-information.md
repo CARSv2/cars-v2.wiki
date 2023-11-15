@@ -2,7 +2,7 @@ Here is some helpful information and links from Jeff's original CARS build
 
 [Datasets](https://www.marine.csiro.au/~dunn/dmr/datasets.html#fmts)
 
-Local data in **/home/datalib/eez_data/**
+Local data in **/home/datalib/eez_data/** and **/oa-decadal-climate/work/observations/eez_data/**
 Datasets used in CARS2006 and 2009 in matlab format are in boa_obslvl and boa_obslvl_09
 
 Duplicates in boa_duplicates
